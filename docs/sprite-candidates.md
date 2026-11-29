@@ -5,6 +5,10 @@ so Dave can look and pick. A scheduled Claude task adds new finds every week (ne
 
 ## What we're looking for
 
+**Tone (Dave, 29 Nov 2026):** the game reads too goofy right now. Go grimier and darker across sprites, interface and
+sound: gritty, worn, blood-stained, Souls-like or Blasphemous-like rather than bright or cute. Interface kits (frames,
+bars, buttons, boss bars) are now a wanted category, and the current sounds should be replaced, not just topped up.
+
 From `docs/STYLE_GUIDE.md` and `docs/ideas.md`:
 
 - **Look:** gothic dark fantasy pixel art, light from the top left, 1 px dark outline, 5 to 7 step colour ramps.
@@ -93,3 +97,43 @@ Sounds looked at and skipped:
 - [80 CC0 creture SFX #2](https://opengameart.org/content/80-cc0-creture-sfx-2) and [Dark Dungeon Ambience](https://opengameart.org/content/dark-dungeon-ambience): no licence shown; check the live page.
 - [Medieval Fantasy Inventory Sounds Lite](https://visionaryeight.itch.io/medieval-fantasy-inventory-item-sounds-lite) ($9.99) and [Rummage & Loot](https://justinjetzorbas.itch.io/rummage-loot) ($8): no licence stated.
 - Gaps still open: biome ambience beds (dripping crypt, foundry machinery, flesh pit), crafting sounds, and UI.
+
+## Batch 2 (29 Nov 2026): grim direction
+
+Searched for a grimier, darker look and feel, plus interface kits and replacement sounds.
+
+### Grim sprites and tiles
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Dark Enemies Pack](https://williamqm.itch.io/dark-enemies-pack) | WilliamQM | PWYW; $2 to $6 CAD per creature | Commercial OK, don't resell; no AI | 32 to 64 px | Beholder, knight, paragon, behemoth, reaper + spells, all with idle/run/attack/hurt/death | ★★★ | We already use its rat; the rest would make a matching grim roster |
+| [Hell Tiles + The Damned](https://gandalfhardcore.itch.io/pixel-art-hell-tiles-enemies-asset-pack-32x32) | GandalfHardcore | $6.99 | Commercial OK; no redistribution | tiles 32 px, enemies 64 px | Hell floors and walls with skulls, spikes, fire; damned souls with walk/attack/death | ★★★ | A hell biome and shambling damned enemies (side-view tiles, so reference or re-cut for iso) |
+| [Blood, Gore and More](https://luckythespacecat.itch.io/blood-and-gore-asset-pack) | Luckythespacecat | PWYW | CC-BY 4.0 (credit) | 32 px | Beating heart, lungs, flesh, crimson trees, pentagram, cultist, dark lord | ★★★ | The flesh pit biome, cultist enemies, gore decor |
+| [Death sprites](https://myaumya.itch.io/death-sprites) | Myaumya | $1 | Commercial OK, no resale; no AI | 64 × 64 | A reaper with idle, walk, attack, hurt, death | ★★ | A reaper mini-boss |
+| [A Dark Dungeon RPG Tileset](https://wrlck.itch.io/a-dark-dungeon-rpg-tileset) | Elisha (wrlck) | $13 | Any project, commercial OK | 16 px (+2×, 3×) | 400+ tiles: punishment chamber with chains, skeletons and blood; caverns | ★★ | Grim props and palette reference for the crypt; top-down, not iso |
+
+### Grim interface kits
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Pixel Art UI: Gothic Dark Fantasy](https://spellsoftpixel.itch.io/pixel-art-ui-gothic-medieval-rpg-dark-fantasy) | SpellSoft Pixel | $7.99 | Commercial OK; no redistribution | two sizes | HP/stamina/mana bars, enemy HP bar, portrait border, buttons; "Dark Souls, Bloodborne vibes" | ★★★ | Replacing our HUD bars and buttons |
+| [Gothic Pixel UI](https://abyssowl.itch.io/gothic-pixel-ui) | AbyssOwl | Free demo; paid full | Commercial OK, **credit required**; no AI | 16/24/32 px icons | 272 frames, borders, bars, sliders, toggles in gold, bronze, stone and wood | ★★★ | Menus, inventory and stash frames (try the free demo first) |
+| [Dark Ages UI](https://hypnobius.itch.io/dark-ages-ui) | Hypnobius | PWYW | Commercial OK, credit optional; no AI | 32 px | Menu frame autotiles, buttons, scrollbars, stat bar | ★★ | A quick, free test of a darker menu frame |
+
+### Sounds to replace the current ones
+
+| Pack | Artist | Price | Licence | Format | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Gore Sound Effects](https://ad-sounds.itch.io/gore-sound-effects-audio-pack) | AD Sounds | $9.99 | Commercial OK (non-exclusive) | 300+ files | Bones breaking, blood spurts, bites, stabs, crushes | ★★★ | `hit`, `crit`, `kill`, `bigkill`: wet and heavy instead of punchy |
+| [Melee Combat Sound Effects](https://ad-sounds.itch.io/melee-combat-sound-effects) | AD Sounds | $9.99 | Commercial OK (non-exclusive) | ~450 files | Swords, axes, spears, metal, swooshes, cinematic hits | ★★★ | `swing`, `hurt`, armour and blocks |
+| [DOOM SFX Pack](https://darkfantasystudio.itch.io/doom-sfx-pack) | Dark Fantasy Studio | €9 | Royalty-free for commercial use; no AI | 24 impacts + variants | Sub-bass hits, distorted booms, braams | ★★ | Boss slams, `descend`, the Warden's death |
+| [Impact Gore SFX](https://nvthicprod.itch.io/impact-sfx) | Nvthic Sounds | Free / PWYW | Royalty-free, commercial OK | 4 sounds | Meaty gore impacts | ★★ | A free test of a grimmer `hit` |
+| [Sonniss GDC 2026 Bundle](https://bedroomproducersblog.com/2026/03/16/sonniss-gdc-2026-bundle/) | Sonniss | Free | Royalty-free, commercial OK | 7.5 GB WAV | Huge mixed library: voices, ambience, foley, glitches | ★★ | Dig for ambience beds and creature voices (needs browsing) |
+
+Batch 2 looked at and skipped:
+
+- [Dark RPG GUI Kit](https://sevenevesai.itch.io/dfgui): AI-assisted graphics (says so on the page).
+- [Dark Fantasy Character Pack](https://masuone.itch.io/dark-fantasy-character-pack): no AI statement, and a commenter says it's AI with no denial.
+- [Ultimate Dark Fantasy UI](https://finnmercury.itch.io/ultimate-dark-fantasy-ui-v20) ($4.99, Souls-like boss bars, a great look) and [Medieval Gothic UI](https://gabrielatot.itch.io/gothic-medieval-ui): no licence on the page. Worth asking FinnMercury.
+- [Blood & Wounds Sounds](https://the-sound-guild.itch.io/blood-wounds-sounds), [DT Sound weapons](https://dt-sound.itch.io/medieval-fantasy-weapons-combat), [DT Sound UI](https://dt-sound.itch.io/medieval-fantasy-ui-sfx), [Cyberwave UI SFX](https://cyberwave-orchestra.itch.io/ultimate-medieval-fantasy-ui-sound-effects): no licence on the page; the UI ones are also clean rather than grim.
+- [Dark Dungeon: Pixel Horror Tileset](https://tinypixeldev.itch.io/dark-dungeon-pixel-horror-tileset): says CC0 and "do not redistribute" at once; ask before use.
