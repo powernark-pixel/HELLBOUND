@@ -137,3 +137,50 @@ Batch 2 looked at and skipped:
 - [Ultimate Dark Fantasy UI](https://finnmercury.itch.io/ultimate-dark-fantasy-ui-v20) ($4.99, Souls-like boss bars, a great look) and [Medieval Gothic UI](https://gabrielatot.itch.io/gothic-medieval-ui): no licence on the page. Worth asking FinnMercury.
 - [Blood & Wounds Sounds](https://the-sound-guild.itch.io/blood-wounds-sounds), [DT Sound weapons](https://dt-sound.itch.io/medieval-fantasy-weapons-combat), [DT Sound UI](https://dt-sound.itch.io/medieval-fantasy-ui-sfx), [Cyberwave UI SFX](https://cyberwave-orchestra.itch.io/ultimate-medieval-fantasy-ui-sound-effects): no licence on the page; the UI ones are also clean rather than grim.
 - [Dark Dungeon: Pixel Horror Tileset](https://tinypixeldev.itch.io/dark-dungeon-pixel-horror-tileset): says CC0 and "do not redistribute" at once; ask before use.
+
+## Batch 3 (4 Dec 2026)
+
+This week leans on the thinnest categories: the slot machine (no ★★★ yet), biome tiles, biome ambience beds
+(foundry and flesh pit), boss music and UI sounds. Every licence below was read on the pack's own page today.
+
+### Monsters
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [UNDEAD Enemy Pack 1](https://fangondev.itch.io/undead-enemy-pack-1) | FangonDev | Ghoul free; full pack $2+ | Commercial OK, modify OK, credit optional; no resale; not for AI | not stated | Ghoul, Cyclops, Undead Mage with idle, walk, spotted, attacks, hurt (not the mage), death | ★★★ | Crypt ghouls and an undead caster; the free ghoul is an easy first test |
+| [2D Pixel Art Ghoul Sprites](https://elthen.itch.io/2d-pixel-art-ghoul-sprites) | Elthen | $15 (name-your-price option shown) | Commercial use allowed (page text, full licence on a linked page) | 32 × 32 | Ghoul with idle, move, attack, damage, death | ★★★ | Same artist as the batch 1 demon, so the two would match side by side |
+
+### Biome tiles (isometric)
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [2D Isometric Pixel Art Cave Tiles](https://opengameart.org/content/2d-isometric-pixel-art-cave-tiles) | Kipperfalcon | Free | CC0 (README conflict fixed by the author) | 32, 64 and 128 px | 101 iso cave tiles and 69 props: rocks, minerals, resources | ★★★ | Flooded crypt and foundry rock, plus ore props for crafting-material nodes; check the palette against ours |
+
+### Slot machine and crafting icons
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Gothic Slot](https://yvanzk.itch.io/gothic-slot) | yvanzk | $3.99 | Commercial OK, edits OK, credit optional; no resale; no AI | not stated (cropped PNGs) | Machine body, reels, lever, tombstones, jackpot sign, buttons, arrows, animated coin | ★★★ | The slot machine itself: already gothic, so it needs a recolour rather than a reskin |
+| [81 Blood Magic Spells](https://captainskolot.itch.io/81-blood-magic-spells-pixel-art-pack-dark-rituals-hemomancy-icons) | CaptainSkolot | $4.49 (50% off $8.99) | Commercial OK, modify OK, credit optional; no resale; AI not mentioned | 32 × 32 | 81 dark-red spell icons (curses, vampiric rites) | ★★ | Skill and perk icons for blood skills, or flesh pit "corruption" materials; icons only, not animated |
+
+### Sounds
+
+| Pack | Artist | Price | Licence | Format | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [The Factory: Industrial Soundscapes](https://audible-dread.itch.io/the-factory-industrial-soundscapes) | Audible Dread | $8.90 | Commercial OK, credit not needed; no resale | WAV + OGG, 20 tracks | Abandoned-factory soundscapes, tagged horror and ambient | ★★★ | The foundry biome's ambience bed (loop points not stated, check) |
+| [Horror Ambiences](https://cyberleaf.itch.io/horror-ambiences) | Cyberleaf Studio | $9 | "Unrestricted" commercial or non-commercial use (included licence) | WAV + OGG, 30 loops (52 min) | 15 seamless horror base loops plus 15 element layers to stack on top | ★★★ | Flesh pit and crypt beds; the layers let one biome vary room to room |
+| [Dark Fantasy Music: Boss Battles](https://intersonic-sound.itch.io/dark-fantasy-music-boss-battles) | Intersonic Sound | $20 | Commercial games OK, credit not needed; can't sell the music on its own | WAV, 88 files | 10 tracks, 41 adaptive loops, stingers, percussion loops, 30 voice files | ★★★ | Boss music for the Warden and the Oculus, with stingers for phase changes |
+| [6 Dark Fantasy Boss Battle Tracks](https://alkakrab.itch.io/6-dark-fantasy-boss-battle-tracks) | alkakrab | Free | "Absolutely free for commercial use" (page text, no named licence) | MP3/OGG/WAV, 6 tracks + loops | Dark boss battle tracks with separate loop files | ★★ | A free first try at boss music before buying the Intersonic pack |
+| [UI Activation SFX Pack](https://darkfantasystudio.itch.io/ui-activation-sfx-pack) | Dark Fantasy Studio | €9 | Royalty-free, commercial OK; no AI | WAV, 48 sounds (+ reversed) | Menu, button, transition and confirm sounds | ★★ | `ui`, `hover`, `equip` and `node`; same studio as batch 1's fire and batch 2's DOOM packs |
+
+Batch 3 looked at and skipped:
+
+- [Pixel Skeleton Asset pack](https://monopixelart.itch.io/skeletons-pack): commercial OK, but the page says not to modify it while the artist's comment says you may. Ask first.
+- [Isometric Workstations](https://madburlito.itch.io/isometric-workstations) (forge, alchemy and butchering tables): page discloses AI-assisted code and generated textures.
+- [Isometric Tiles: Lava Grounds](https://isotileuniverse.itch.io/isometrictiles-lavagrounds-set-01): no licence on the page (and 64 × 128 tiles).
+- [Casino Sound Effects 2](https://gravity-sound.itch.io/casino-sound-effects-2) ($19.99, reels and jackpots) and [Casino Slots Complete Game Audio Pack](https://jamesthecomposer.itch.io/casino-slots-complete-game-audio-pack) ($5): no licence on the page. The second is cheap and has reel spin/stop and jackpots; worth asking the author.
+- [Organic Fleshy Interface SFX](https://stormwave-audio.itch.io/organic-fleshy-interface-sfx-pack) and [Game Crafting SFX](https://stormwave-audio.itch.io/game-crafting-sfx-pack): "royalty-free" with the terms only in a PDF. The fleshy UI sounds are a great flesh pit fit if the PDF checks out.
+- [Anvils & Hammers SFX](https://blackmid.itch.io/anvils-hammers-sfx), [Dark Dungeon Soundscapes 2](https://rawambience.itch.io/dark-dungeon-soundscapes-2), [Underground Atmospheres](https://ogsoundfx.itch.io/underground-atmospheres), [ARPG Dungeon Music: Crypt](https://intersonic-sound.itch.io/arpg-dungeon-music-crypt), [Horror Ambience Pack](https://alexmorganwest.itch.io/horror-ambience-pack): no licence on the page (Rawambience's has crypt drips and catacomb echoes, a strong fit if confirmed).
+- [Caves and Dungeons](https://sonusnovum.itch.io/caves-and-dungeons): "free to use however you wish" but no stated licence or format.
+- [5 Free Dark Ambiences](https://ly-filmmusic.itch.io/5-free-dark-ambiences-for-your-game): non-commercial only.
+- Gaps still open: slot machine sounds (reels, lever, jackpot) with a clear licence, crafting sounds, a dripping-crypt bed with a confirmed licence, and animated lightning and blood spell effects.
