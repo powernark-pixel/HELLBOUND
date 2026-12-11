@@ -184,3 +184,47 @@ Batch 3 looked at and skipped:
 - [Caves and Dungeons](https://sonusnovum.itch.io/caves-and-dungeons): "free to use however you wish" but no stated licence or format.
 - [5 Free Dark Ambiences](https://ly-filmmusic.itch.io/5-free-dark-ambiences-for-your-game): non-commercial only.
 - Gaps still open: slot machine sounds (reels, lever, jackpot) with a clear licence, crafting sounds, a dripping-crypt bed with a confirmed licence, and animated lightning and blood spell effects.
+
+## Batch 4 (11 Dec 2026)
+
+This week aims at the gaps batch 3 left open: animated lightning and blood spell effects, crafting sounds, crypt and
+foundry ambience beds with a clear licence, and darker monster voices. Every licence below was read on the pack's own
+page today.
+
+### Spell and hit effects
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Magic VFX Pack 1](https://thundersnowpixel.itch.io/magic-vfx-pack-1) | ThundersnowPixel | PWYW ($3 suggested; 2 effects free) | Commercial OK, modify OK, credit optional; no redistribution; not for AI training; no AI used | 64 to 96 px frames | 9 animated effects incl. Thunderbolt (lightning), Black Hole (dark), Fireball, Impact, with Aseprite files | ★★★ | Lightning strikes, a dark void spell, and a generic hit flash; frame sizes are close to ours |
+| [Blood Knight VFX](https://frostwindz.itch.io/pixel-art-blood-knight-vfx) | Frostwindz | $6.50 | Commercial OK, modify OK, credit optional; no redistribution; no AI used | 128 to 256 px canvases | 6 animated blood skill effects (7 to 21 frames), PSD + PNG frames | ★★★ | Blood skills and the Blood Altar; the first animated blood spells we've found. Canvases are large, so check the effect size inside |
+| [Skill Animations: Lightning](https://frostwindz.itch.io/pixel-art-skill-animations-lightning) | Frostwindz | PWYW | Commercial OK, modify OK, credit optional; no redistribution | 128 to 256 px canvases | 6 lightning effects (4 to 8 frames), PSD + PNG frames | ★★ | Lightning spells and a boss strike; same artist as Blood Knight so they'd match |
+
+### Monsters
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Animated Monsters](https://stealthix.itch.io/animated-monsters) | Stealthix | PWYW | CC0 | not stated (small; 39 kB zip) | Zombie, skeleton, witch with idle, walk, punch, hurt, fall | ★★ | Free crypt filler enemies with the full set of rows; likely needs a darker recolour |
+
+### Sounds
+
+| Pack | Artist | Price | Licence | Format | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Infernal Creature Vocalizations](https://magicsoundeffects.itch.io/infernal-creature-vocalizations) | Magic Sound Effects | $15 | Commercial OK, modify OK, no royalties; no redistribution (one line says "one commercial project", which is fine for us) | WAV + OGG, 224 sounds | Roars, growls, 28 deaths, 24 pains, attack voices for demons and undead | ★★★ | Demon and imp voices, hurt and death cries; big enough to give each monster its own set |
+| [ZOMBIE VOICES SFX Pack](https://darkfantasystudio.itch.io/zombie-voices) | Dark Fantasy Studio | €2.99 | Royalty-free, commercial OK; editing not mentioned; no AI used | WAV + MP3, 40 sounds | Groans, snarls, creature vocalisations | ★★ | Ghouls and other undead in the crypt; cheap, same studio as earlier picks |
+| [Crafts & Tools Sound Effects](https://ad-sounds.itch.io/crafts-tools-sound-effects) | AD Sounds | $4.99 (50% off $9.99) | Commercial OK, modify OK, no credit; no resale or redistribution; no AI used | 200+ files (format not stated) | Hammering, working on metal, sawing, digging, water, each with separate layers | ★★★ | Crafting sounds (the first ones with a clear licence) and foundry one-shots; same studio as batch 2's gore and melee packs |
+| [Horror Game Ambiences](https://levivb.itch.io/horror-game-ambiences) | LeviVB | $9 | Commercial OK, modify OK, credit optional; no resale or redistribution as sounds | WAV, 70 loops (54 min) | Ambience beds, designed horror ambiences, room tones, rain and wind | ★★★ | Crypt and flesh pit beds; room tones are good for a quiet layer under the music |
+| [Fantasy Ambiences](https://cyberleaf.itch.io/fantasy-ambiences) | Cyberleaf Studio | $9 | "Unrestricted" commercial or non-commercial use (included licence) | 17 seamless loops (53 min) | Dungeon I and II, Hellish Dungeon I and II, Cave, Mines, Temple | ★★ | Hellish Dungeon for the deeper floors, Mines as a starting point for the foundry; same studio as batch 3's Horror Ambiences |
+
+Batch 4 looked at and skipped:
+
+- [Dwell: Long-Form Place Beds](https://csaf.itch.io/dwell-place-beds): crypt, forge, machine hall and sewer beds with loop points and a clear licence, but the page discloses AI assistance.
+- [Bio Vault](https://chiewaters.itch.io/bio-vault): isometric flesh and organ props (a perfect theme), but tagged AI-assisted and faux-3D rather than pixel art.
+- [FX Pixel Series: Blood](https://xilurus.itch.io/fx-pixel-series-blood): page text allows commercial use but the listed licence is CC BY-NC-ND.
+- [Pixeltier's Icons: Staves, Spellbooks, Orbs & Scrolls](https://pixeltier.itch.io/pixeltiers-icons-staves-spellbooks-orbs-scrolls): 16 px orbs, but the licence is struck through and the pack has moved into a bigger "Ultimate" pack. Worth finding that pack next week.
+- [100 Orb Pack](https://xanthius.itch.io/100-orb-pack): 256 px painted orbs, not pixel art, and no full licence.
+- [Undead Pixel Monster Pack](https://raharlpixel.itch.io/undead-pixel-monster-pack): licence fine, but front-facing only with no walk, hurt or death.
+- [Isometric Goblin Pack](https://philtacular.itch.io/pixel-art-tileset-isometric-goblin-pack): same 32 px iso grid as batch 1's dungeon pack, but goblin camp props don't fit a biome we need.
+- [Blacksmith Sounds Pack](https://audiopixel.itch.io/blacksmith-sounds-pack) (€18.99), [Ancient Caves Ambiences](https://rawambience.itch.io/ancient-caves-ambiences) (drips), [Dungeon Ambience](https://gravity-sound.itch.io/dungeon-ambience) (65 loops with drips and chains), [Creature Voices](https://rawambience.itch.io/creature-voices-sound-effects): no licence text on the page. Gravity Sound's is the best crypt fit if the terms check out.
+- [Slot Machine Sound Effects](https://joelheath42.itch.io/slot-machine-sound-effects): no licence stated. [Cards And Casino](https://indiesfx.itch.io/indiesfx-s025c) (fruit machine roll, stop and bonus sounds): terms only in an included PDF.
+- Couldn't open (site error), so not checked: [Casino Slot Machine SFX](https://gravity-sound.itch.io/casino-slot-machine-sfx), Fusehive's [mechanical fruit machine](https://fusehive.itch.io/mechanical-fruit-machine-slots-sound-effects-library-retro-analog-slot-game-soun) and [progressive slots](https://fusehive.itch.io/progressive-slots-and-classic-fruit-machines-casino-slot-game-royalty-free-sound) libraries, [CREATURE Sfx pack](https://darkfantasystudio.itch.io/creature-sfx-pack), [Cave Interior Atmosphere Loops](https://asaksfx.itch.io/cave-interior-atmosphere-loops), and OpenGameArt's [loopable dungeon ambience](https://opengameart.org/content/loopable-dungeon-ambience). Try these first next week.
+- Gaps still open: slot machine sounds (reels, lever, jackpot) with a clear licence, 16 px currency-orb icons, and isometric tiles for the foundry and flesh pit.
