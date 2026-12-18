@@ -228,3 +228,53 @@ Batch 4 looked at and skipped:
 - [Slot Machine Sound Effects](https://joelheath42.itch.io/slot-machine-sound-effects): no licence stated. [Cards And Casino](https://indiesfx.itch.io/indiesfx-s025c) (fruit machine roll, stop and bonus sounds): terms only in an included PDF.
 - Couldn't open (site error), so not checked: [Casino Slot Machine SFX](https://gravity-sound.itch.io/casino-slot-machine-sfx), Fusehive's [mechanical fruit machine](https://fusehive.itch.io/mechanical-fruit-machine-slots-sound-effects-library-retro-analog-slot-game-soun) and [progressive slots](https://fusehive.itch.io/progressive-slots-and-classic-fruit-machines-casino-slot-game-royalty-free-sound) libraries, [CREATURE Sfx pack](https://darkfantasystudio.itch.io/creature-sfx-pack), [Cave Interior Atmosphere Loops](https://asaksfx.itch.io/cave-interior-atmosphere-loops), and OpenGameArt's [loopable dungeon ambience](https://opengameart.org/content/loopable-dungeon-ambience). Try these first next week.
 - Gaps still open: slot machine sounds (reels, lever, jackpot) with a clear licence, 16 px currency-orb icons, and isometric tiles for the foundry and flesh pit.
+
+## Batch 5 (18 Dec 2026)
+
+This week goes after the gaps batch 4 left open: isometric tiles, currency orbs and crafting gems, slot machine
+sounds, and a dripping-crypt bed with a clear licence. Every licence below was read on the pack's own page today.
+Last week's "couldn't open" pages (Gravity Sound's slot SFX, the two Fusehive slot libraries, CREATURE Sfx, Cave
+Interior Atmosphere Loops, OpenGameArt's loopable dungeon ambience) still wouldn't load, so they stay unchecked.
+
+### Monsters
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [UNDEAD Enemy Pack 2](https://fangondev.itch.io/undead-enemy-pack-2) | FangonDev | Dark Mage free; full pack price not shown | Commercial OK, modify OK, credit optional; no resale; not for AI; no AI used | 32 × 32 (tag) | Dark Mage, Dark Brawler (transforms) and Dark King (summons a shield), each with idle, walk/run, attacks, hurt, death | ★★★ | Sequel to batch 3's Undead Pack 1, so they'd match: undead casters for the crypt and the Dark King as a mini-boss |
+
+### Biome tiles and props (isometric)
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Fantasy Isometric Pixel Art Pack](https://kabukidanshi.itch.io/fantasy-pixel-art-pack) | Kabukidanshi | PWYW | Commercial OK **with credit**; no redistribution; no AI used | 32 × 32, **32 × 16** and 16 × 16 | Dungeon floor and wall tiles, items, some animated | ★★ | Same 32 × 16 diamond as our world, so a quick test of tiles that drop straight in; plain dungeon, so it'd need a biome recolour |
+| [Isometric Castle Dungeon](https://sythpixie.itch.io/isometric-castle-dungeon) | sythpixie | PWYW | Commercial OK **with credit** (artist's reply on the page; no formal licence text); no AI used | 32 px iso | 70+ objects, 3 block designs in 2 sizes, 11 outline forms | ★★ | Dungeon props and blocks with outlines; a base to repaint as flooded crypt or foundry pieces |
+
+### Crafting materials and currency orbs
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [32x32 Pixel Art Gem Icon Pack](https://saikofae.itch.io/32x32-pixel-art-gem-pack) | saikofae | $4.20 (16% off $5) | Commercial OK, modify OK, credit appreciated; no resale; AI not mentioned | 32 × 32 (draw at half size) | 120 cut jewels in 12 colours, 60 crystal shards, ~26 named gemstones, pearls; outlined versions | ★★ | Biome crafting materials: one shard colour per biome, named gems for the rare "signature" drops |
+| [Magic Sphere](https://wenrexa.itch.io/item-magics) | Wenrexa | PWYW | CC0 (page devlog "License Free CC0"); no AI used | 16 to 512 px exports | 35 glowing magic spheres in every size | ★★ | Currency orbs for rerolling and adding affixes; hand-drawn rather than pixel art, so check the 16 px export reads well next to our icons |
+
+### Sounds
+
+| Pack | Artist | Price | Licence | Format | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Monster Vocalization Sound Pack](https://morphonaut.itch.io/monster-vocalization-sound-pack) | MorphonautAudio | $2+ | CC0; no AI used | 103 sounds (file type not stated) | Raw growls, roars, hisses, screeches: undead, golem, troll, banshee, minotaur and more | ★★★ | Cheap CC0 voices for every monster (undead groans for the crypt, golem for the foundry); raw, so trim and pitch down |
+| [10 Dungeon Drones](https://davelindsay.itch.io/10-dungeon-drones) | Dave Lindsay | $1 (90% off $10) | CC-BY 4.0 (**credit "Dave Lindsay"**); no redistribution; no AI used | WAV 48 kHz/24-bit, 10 loops | 10 loopable dungeon drone ambiences | ★★★ | The `ambience` bed per biome, replacing the synthesised cathedral drone; a clear licence for once |
+| [Blood, Flesh, Bones Sound Pack 1](https://magicsoundeffects.itch.io/blood-flesh-bones-sound-pack-1) | Magic Sound Effects | $4.50 (70% off $15) | Commercial OK, unlimited projects, modify OK; no standalone redistribution (one line says "one commercial project", fine for us); AI not mentioned | WAV + OGG, 300 sounds | 136 blood/flesh/gore and 164 bone/crunch sounds | ★★ | Flesh pit one-shots and squelches, plus `kill` and `crit` variety; same studio as batch 4's Infernal Creature Vocalizations |
+| [Demon Vocalizations](https://magicsoundeffects.itch.io/demon-vocalizations) | Magic Sound Effects | $12 | Same terms as above; AI not mentioned | WAV + OGG, 168 sounds | 16 attacks, 16 deaths, 16 pains, 16 growls, 16 roars, laughs, idles, snarls | ★★ | Demon and Warden voices if Infernal Creature Vocalizations isn't enough; the laughs would suit a boss |
+| [Pachinko/Slots Jackpot Sounds](https://otabe.itch.io/pachinkoslots-jackpot-sounds) | otabe | $3+ | Any project incl. commercial, no credit (page text); AI not mentioned | WAV, 5 sounds | Five jackpot fanfares from Japanese pachinko and slot machines | ★ | The slot machine jackpot, pitched down and run through reverb; no reels or lever, so still only part of the gap |
+
+Batch 5 looked at and skipped:
+
+- [Monogon Isometric Dungeon](https://maxparata.itch.io/monogon-isometricdungeon): 1000+ iso dungeon sprites, but CC BY-ND (no recolouring).
+- [Isometric Isolation](https://zatoart.itch.io/isometric-isolation): free version is non-commercial only; the paid one is fine but it's villages and forests.
+- [Tiny Dungeons: Hell Biome](https://roupiks.itch.io/tiny-dungeons-hell-biome): licence fine and animated enemies, but 16 px top-down.
+- [Undead Asset Pack](https://deepdivegamestudio.itch.io/undead-asset-pack): 16 px, idle animation only.
+- [Free 32x32 Isometric Tile Pack](https://kyle-d.itch.io/free-isometric-tile-pack): only 8 grass and ground tiles, and the custom terms clash with the CC-BY tag.
+- [Dark Dungeon Ambience Vol. 1](https://juanjosound.itch.io/dark-dungeon-ambience-vol-1): free, but no seamless loops, full terms only in an included text file, and AI cover art.
+- [Universal Slots Sound Effects Library](https://fusehive.itch.io/universal-slots-sound-effects-library-modern-online-slot-game-sounds-win-tunes): $299.99, upbeat online-casino sounds, and no licence on the page.
+- [Coin Payout](https://floraphonic.itch.io/coin-payout) (coins on a metal tray plus a jackpot coin loop, a good slot fit), [Scary Monster Sounds](https://floraphonic.itch.io/scary-monster-sounds), [Magic Orb Icon Pack](https://aami-marlowe.itch.io/magic-orb-icon-pack), [Pixel art assets: Forge](https://erien.itch.io/pixel-art-assets-forge) (iso forge with anvil and cauldron), [Gnarly Horror Tiles](https://wolfshadestudios.itch.io/gnarly-2d-pixel-art-horror-tiles) (flesh and blood-pool tiles), [Isometric Tiles: Lava River](https://isotileuniverse.itch.io/isometrictiles-lavariver-set-01): no licence on the page. Floraphonic's coin payout and Erien's forge are worth asking about.
+- [Flesh And Blood SFX Pack](https://stormwave-audio.itch.io/flesh-and-blood-sfx-pack) and [RPG Dungeon Sounds Pack](https://placeholder-assets.itch.io/rpg-dungeon-sounds-pack) (chains, drips, gates): terms only in an included PDF.
+- Gaps still open: slot machine reel spin and lever sounds with a clear licence, isometric tiles that already look like a foundry or flesh pit (everything iso so far is plain dungeon), and pixel-art 16 px currency orbs.
