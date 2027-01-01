@@ -329,3 +329,59 @@ Batch 6 looked at and skipped:
 - [32 x 32 Pixel Isometric Tiles](https://scrabling.itch.io/pixel-isometric-tiles): listed as CC-BY but the page's own terms conflict, and no dungeon tiles. [Dungeon Ambience + Footsteps](https://jelyqs.itch.io/dungeon-ambience-footsteps-sfx-40-dungeon-sounds-wav-ogg): licence fine, but thin synthesised sounds when we want recorded weight.
 - Couldn't open: [Casino Slot Machine SFX](https://gravity-sound.itch.io/casino-slot-machine-sfx) and Fusehive's [mechanical fruit machine](https://fusehive.itch.io/mechanical-fruit-machine-slots-sound-effects-library-retro-analog-slot-game-soun) (third week running, so stop retrying), OpenGameArt's [loopable dungeon ambience](https://opengameart.org/content/loopable-dungeon-ambience), [DUNGEON NOISE Sfx pack](https://darkfantasystudio.itch.io/dungeon-noise-sfx-pack), [UNHALLOWED boss track](https://joelmakesmusic.itch.io/unhallowed), [Casino & Slots](https://ahustga.itch.io/casino-slots/devlog/1735125/version-20-chips-cards-and-dice-from-real-recordings).
 - Gaps still open: clean single reel-stop sounds (the slot recordings above need cutting up), isometric flesh pit and foundry tiles made without AI, a long dripping-crypt bed, and more boss music with a clear licence.
+
+## Batch 7 (1 Jan 2027)
+
+This week goes after the gaps batch 6 left open: boss music, a long dripping-crypt bed, a flesh pit bed, separate
+reel-stop sounds and foundry tiles. It also adds the first interface kit since batch 2. Each licence below was read on
+the pack's own page, but often from a saved copy, so re-check price and licence before buying or downloading. Only the
+page text could be read, not the preview pictures or the audio, so **Fit** is judged on sizes, animations and descriptions.
+
+### Monsters
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Dark Fantasy Big Boss 1](https://zneeke.itch.io/dark-fantasy-big-boss-1) | zneeke | Free version; full pack $3 | Commercial OK, modify OK; no resale or redistribution, even modified; not for AI training or NFT projects; no AI used | 80 × 64 canvas, effects 48 × 48 | Idle, walk, 3 attacks, a summon, hit, death; PNG and Aseprite files. The free version has idle, walk, one attack, hit and death | ★★★ | A new boss next to the Warden (56 px): every row we need, and a summon attack for a phase change. Try the free version first |
+| [Undead Gentleman](https://spellsoftpixel.itch.io/undead-gentleman) | SpellSoft Pixel | $6.99 | Commercial OK, modify OK; no redistribution or resale, even modified; no AI used | 63 px tall when idle | Idle 12, walk 16, attack 6, hurt 4, death 8 frames | ★★ | A crypt elite or mini-boss; same artist as batch 2's gothic interface kit. About twice the knight's height, and only one attack |
+
+### Biome tiles and props (isometric)
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Isometric Sci-Fi Industrial set](https://tauront7.itch.io/isometric-sci-fi-tile-set) | Tauront | $2 | Commercial OK, modify OK, **credit required**; no redistribution or resale, even modified; no AI used | 32 × 32 (tag) | Floor, wall, stairs, footbridge, railings, ladder, spilled oil; animated doors, oil barrel, vent, cables, wall panel and elevator | ★★ | The closest iso foundry set so far: vents, bridges, barrels and a lift. It's purple sci-fi, so it needs a rust-and-ember recolour and the computers left out; check its angle against our 32 × 16 diamond |
+
+### Interface kits
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Pixel Dark Fantasy GUI](https://finnmercury.itch.io/pixel-souls-like-gui) | Finnmercury | $1.11 (25% off $1.49) | Commercial OK, modify OK, **credit "Finnmercury"**; no resale, even modified; not for NSFW projects; AI not mentioned | item slots for 16 × 16 icons | Health and stamina bars, healing potions, **boss bar**, menu selector, item slots, menu corners, sliders, checkboxes; Aseprite file | ★★★ | A Souls-like HUD and boss bar whose slots already fit our 16 px icons. Same artist as the Ultimate Dark Fantasy UI we skipped in batch 2 for having no licence; this one states it |
+
+### Spell and hit effects
+
+| Pack | Artist | Price | Licence | Size | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [Super Pixel Blood FX Pack 1](https://untiedgames.itch.io/super-pixel-blood-fx-pack-1) | Untied Games | $3.49 (sale, normally $6.99) | Commercial OK **with credit**; no reselling the asset itself; editing not mentioned in the summary (full text in a linked file, not opened); no AI used | 32 × 32 and 64 × 64 | 10 animated effects (3 streams, 3 bursts, 4 splashes), each in 6 colours; single frames and sheets | ★★★ | More variety on hits and kills next to the Blood FX we already use; the streams suit the vat and the Blood Altar |
+
+### Sounds
+
+| Pack | Artist | Price | Licence | Format | What's in it | Fit | Would be used for |
+|---|---|---|---|---|---|---|---|
+| [RPG Bosses](https://ppeak.itch.io/rpg-bosses) | PPEAK (Preston Peak) | $12 (25% off $16) | Commercial OK **with credit "PPEAK"**; links to CC-BY 4.0; no AI used | WAV 48 kHz/24-bit, 13 tracks | Two boss battles, each with its own entrance and 2 stingers; 2 bell tracks; 3 combat loops. Loops are seamless | ★★★ | Two matching boss sets, one for the Warden and one for the Oculus: entrance when they wake, stingers for phases, a bell for the kill. Cheaper than batch 3's Intersonic pack |
+| [Heart of Sin (loop version)](https://farbeyond-studio.itch.io/heart-of-sin) | FarBeyond Studio | Free / PWYW | CC-BY 4.0 (**credit "Music by FarBeyond Studio"** and link); AI not mentioned | ZIP, 55 MB (file type not stated), 1 track | One epic dark fantasy loop | ★★ | A free boss or arena loop to test before paying for a pack |
+| [Water Dripping in Cave](https://freesound.org/people/Sclolex/sounds/177958/) | Sclolex | Free (Freesound login) | CC0 | WAV 48 kHz/16-bit stereo, 1 min 30 s | Dripping water, heavily processed into a dark, echoing cave or dungeon background | ★★★ | The flooded crypt's bed. Not stated as a loop, so crossfade the ends. Real crypt drips to layer on top: frederic.font's [Water drops in crypt](https://freesound.org/s/322268) (CC-BY 4.0, 1 min 10 s, a Roman crypt in Arles) |
+| [Heartbeat sound (with gurgling)](https://freesound.org/people/LookIMadeAThing/sounds/250846/) | LookIMadeAThing | Free (Freesound login) | CC0 | WAV 44.1 kHz/24-bit stereo, 3 min 48 s | A steady heartbeat with a wet gurgling layer | ★★★ | The flesh pit's bed: the walls have a pulse. Slow it down and pitch it lower; also works for low health. For wet one-shots on top: KVV Audio's [Flesh Manipulation 01](https://freesound.org/people/KVV_Audio/sounds/796506) (CC-BY 4.0, 9 s) |
+| [Mechanical Sounds](https://opengameart.org/content/mechanical-sounds) | BMacZero | Free | CC0 | WAV, 9 files | Clank, 2 light clunks, rattle, 2 squeaky clicks, 2 mechanical movements, typewriter | ★★ | Separate reel stops (clank and clunks) and the lever (squeaky click), over batch 6's reel-spin loop; also small foundry one-shots |
+
+Batch 7 looked at and skipped:
+
+- Licence fine, just not picked this week: [Dark Spell Effects](https://creativekind.itch.io/dark-spell-effects) ($4.80, 7 dark lightning and slash effects, frames up to 256 × 320), [Soulslike UI Kit](https://director-prince.itch.io/soulslike-pixel-art-ui-kit-abyssal-blood-themes) (CC0, free, a small blood-red inventory frame and bars; a good free test), [Dark Orchestra: Dark Fantasy](https://cyberleaf.itch.io/dark-orchestra-dark-fantasy) ($20.40, 38 tracks), [Dark Fantasy Music I](https://elvgames.itch.io/dark-fantasy-music-i) ($4.99, 5 loopable tracks, credit needed), [Dripping in Cavern](https://freesound.org/people/iainmccurdy/sounds/816061) (CC-BY 4.0, 64 s of real drips), [Dark Fantasy Boss Battles](https://bt-loops.itch.io/dark-fantasy-boss-battles) ($139).
+- Penusbmic's [Lord of Flames](https://penusbmic.itch.io/the-dark-series-lord-of-flames-boss), [Tarnished Widow](https://penusbmic.itch.io/the-dark-series-the-tarnished-widow-boss) ($4.99 each, commercial and edits OK) and [Heart Hoarder](https://penusbmic.itch.io/the-dark-series-the-heart-hoarder-boss) ($1.50, commercial OK from a comment reply): full boss animation sets with great themes for the foundry and flesh pit, but no page states the frame size. Worth Dave looking at the previews.
+- [Sinner](https://gabry-corti.itch.io/sinner) ($3, 112 × 80, all five rows): commercial OK, but editing isn't mentioned and we'd need to recolour. Worth asking.
+- AI-assisted: [Meat Compiler](https://saisudan.itch.io/meat-compiler) (CC0, but made with AI generators). [Reelhouse 00](https://csaf.itch.io/reelhouse-00-free-casino-sound-effects-sampler) (free lever pulls, reel spins and stops) is the exact slot machine gap, but its own page wouldn't open; a [third-party listing](https://github.com/skyzhao1223/free-for-creators/issues/32) says the sounds come from AI-assisted code and the cover is AI-made.
+- [Isometric Pipes](https://darkmoonfire.itch.io/isometric-pipes): a good foundry theme, but CC BY-SA.
+- [Tearing Flesh (Slime)](https://freesound.org/s/587388): non-commercial only.
+- No licence on the page: [Monster's Belly](https://finalbossblues.itch.io/monsters-belly) ($2, a full flesh biome with meat walls, tentacles and a beating heart; not listed as isometric, but the best flesh pit theme found, so worth asking), [Horror Ambiences](https://hoveaudio.itch.io/horror-ambiences-sound-effects-pack), [Morphing Organic Textures](https://asaksfx.itch.io/morphing-organic-textures), [Shattered Souls](https://kuma-san.itch.io/shattered-souls-dark-fantasy-orchestral-music-pack), [Dark Fantasy Loops](https://loopnpixel.itch.io/dark-fantasy-loops), [Dark Fantasy Battle Track](https://thomas-brunet.itch.io/dark-fantasy-battle-track-free), [Ambience with heartbeat](https://thedevilorscares.itch.io/ambience-with-heartbeat), [Soulslike Vitals/UI](https://planettycoon.itch.io/soulslike-vitalsui), [Basilisk boss battle loop](https://opengameart.org/content/basilisk-boss-battle-loop), [Spooky Casino](https://fusehive.itch.io/spooky-casino-slot-game-sounds-scary-music-and-sound-effects-library-for-horro) (also $297).
+- Terms too thin or only on a linked page: [Goliath boss music](https://stevenmcdonaldmusic.itch.io/goliath-dark-fantasy-boss-battle-music) ($25, "use it in anything" in a comment only), [Free Dark Fantasy Music](https://lisetteamago.itch.io/free-dark-fantasy-music) ("royalty free", nothing on games or editing), [Worlds of Shadows](https://gamingloops.itch.io/worlds-of-shadows), [Casino Essentials](https://344audio.itch.io/casino-essentials) (and no slot sounds), [Mechanical pack](https://www.freesound.org/people/designerschoice/packs/43618/) (royalty-free per the page, but no named licence per sound).
+- Wrong style: [2D Sideview Boss Creature](https://engvee.itch.io/free-2d-sideview-boss-creature) (192 px and up, not pixel art scale), [Boss Battle Loop](https://opengameart.org/content/boss-battle-loop) (CC0, but tagged "space").
+- Couldn't open: [CRAWLER Sfx pack](https://darkfantasystudio.itch.io/crawler-sfx-pack), [Evil UI](https://lone-ghost.itch.io/evil-ui).
+- Gaps still open: isometric flesh pit tiles with a clear licence, iso foundry tiles that don't need a sci-fi recolour, and pixel-art currency orbs.
